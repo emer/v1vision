@@ -11,7 +11,7 @@ import (
 	"image"
 
 	"cogentcore.org/core/base/errors"
-	"cogentcore.org/core/base/iox/imagex"
+	"cogentcore.org/core/base/imagex"
 	"cogentcore.org/core/base/timer"
 	"cogentcore.org/core/core"
 	"cogentcore.org/core/math32"
