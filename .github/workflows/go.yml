@@ -22,7 +22,7 @@ jobs:
       run: go env -w GOTOOLCHAIN=go1.25.0+auto
 
     - name: Set up Core
-      run: go install cogentcore.org/core@main && core setup
+      uses: cogentcore/core/.github/actions/setup-core@main
 
     - name: Build
       run: go build -v ./...

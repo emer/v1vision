@@ -3,7 +3,6 @@
 This repository contains visual processing packages in Go (golang), focused on providing efficient V1 (primary visual cortex) level filtering of images, with the output then suitable as input for neural networks.
 
 <p align="center">
-    <a href="https://goreportcard.com/report/github.com/emer/v1vision"><img src="https://goreportcard.com/badge/github.com/emer/v1vision" alt="Go Report Card"></a>
     <a href="https://pkg.go.dev/github.com/emer/v1vision"><img src="https://img.shields.io/badge/dev-reference-007d9c?logo=go&logoColor=white&style=flat" alt="pkg.go.dev docs"></a>
     <a href="https://github.com/emer/v1vision/actions"><img alt="GitHub Actions Workflow Status" src="https://img.shields.io/github/actions/workflow/status/emer/v1vision/go.yml"></a>
     <a href="https://raw.githack.com/wiki/emer/v1vision/coverage.html"><img alt="Test Coverage" src="https://github.com/emer/v1vision/wiki/coverage.svg"></a>
